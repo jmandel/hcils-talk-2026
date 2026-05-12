@@ -1,0 +1,5 @@
+.DS_Store
+*.pptx
+*.zip
+__pycache__/
+.venv/
